@@ -29,11 +29,11 @@ También se pueden crear poligonos en SVG, mediante la etiqueta polygon. Con el 
 
 ![Ejemplo 6](https://github.com/jmjimenez2020/Mecatronica-2024-2025/blob/5108450948943cc77b3a884d119911bec872a1f6/L3%20-%20Dise%C3%B1o%202D.%20Inkscape/Ejemplos/Ejemplo6.svg)
 ## Ejemplo 7
-
+Podriamos querer dibujar una serie de puntos unidos con lineas, a esto lo conocemos como multilinea y lo hacemos usando la etiqueta polyline. Se hace de la misma forma que los poligonos, pero estos estan cerrados, empiezan y acaban en el mismo punto, mientras que la multilinea pueden empezar y acabar en puntos distintos.
 
 ![Ejemplo 7](https://github.com/jmjimenez2020/Mecatronica-2024-2025/blob/5108450948943cc77b3a884d119911bec872a1f6/L3%20-%20Dise%C3%B1o%202D.%20Inkscape/Ejemplos/Ejemplo7.svg)
 ## Ejemplo 8
-
+Si queremos renderizar texto, utilizamos la etiqueta text. Definimos las coordenadas del texto y el contenido del mismo.
 
 ![Ejemplo 8](https://github.com/jmjimenez2020/Mecatronica-2024-2025/blob/5108450948943cc77b3a884d119911bec872a1f6/L3%20-%20Dise%C3%B1o%202D.%20Inkscape/Ejemplos/Ejemplo8.svg)
 ## Ejemplo 9
