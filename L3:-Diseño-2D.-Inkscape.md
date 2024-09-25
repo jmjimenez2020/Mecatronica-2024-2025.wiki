@@ -13,8 +13,16 @@ En este segundo ejercicio vamos a definir un rectángulo, pero esta vez queremos
 
 ![Ejemplo 2](https://github.com/jmjimenez2020/Mecatronica-2024-2025/blob/5108450948943cc77b3a884d119911bec872a1f6/L3%20-%20Dise%C3%B1o%202D.%20Inkscape/Ejemplos/Ejemplo2.svg)
 ## Ejemplo 3
-## Ejemplo 3
-## Ejemplo 3
-## Ejemplo 3
-## Ejemplo 3
-## Ejemplo 3
+Esta vez queremos crear un circulo, lo hacemos con la etiqueta circle, al cual le especificamos las coordenadas del centro del circulo cx y cy, y también el radio del mismo r.
+
+![Ejemplo 3](https://github.com/jmjimenez2020/Mecatronica-2024-2025/blob/5108450948943cc77b3a884d119911bec872a1f6/L3%20-%20Dise%C3%B1o%202D.%20Inkscape/Ejemplos/Ejemplo3.svg)
+## Ejemplo 4
+Para dibujar elipses lo podemos hacer de la misma forma que con los circulos, aunque esta vez tenemos que definir el radio horizontal y el vertical además del centro de la misma.
+
+![Ejemplo 4](https://github.com/jmjimenez2020/Mecatronica-2024-2025/blob/5108450948943cc77b3a884d119911bec872a1f6/L3%20-%20Dise%C3%B1o%202D.%20Inkscape/Ejemplos/Ejemplo4.svg)
+## Ejemplo 5
+## Ejemplo 6
+## Ejemplo 7
+## Ejemplo 8
+## Ejemplo 9
+## Ejemplo 10
