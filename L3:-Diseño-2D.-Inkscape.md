@@ -37,13 +37,22 @@ Si queremos renderizar texto, utilizamos la etiqueta text. Definimos las coorden
 
 ![Ejemplo 8](https://github.com/jmjimenez2020/Mecatronica-2024-2025/blob/5108450948943cc77b3a884d119911bec872a1f6/L3%20-%20Dise%C3%B1o%202D.%20Inkscape/Ejemplos/Ejemplo8.svg)
 ## Ejemplo 9
-
+Para añadir varios objetos a una misma imagen simplemente debemos ir añadiendo cada uno de estos al fichero svg, cuidando que las coordenadas de estos sean diferentes para que no se superpongan.
 
 ![Ejemplo 9](https://github.com/jmjimenez2020/Mecatronica-2024-2025/blob/5108450948943cc77b3a884d119911bec872a1f6/L3%20-%20Dise%C3%B1o%202D.%20Inkscape/Ejemplos/Ejemplo9.svg)
 ## Ejemplo 10
-
+Podriamos crear animaciones con la etiqueta animate, al que le especificamos:
+ 
+* attributeName -> Nombre del objeto
+* begin         -> Tiempo en el que comienza la animacion
+* dur           -> Duracion de la animacion
+* from          -> Valor de inicio del parametro
+* to            -> Valor final del parametro
+* repeatCount   -> Numero de veces que se repite la animacion
 
 ![Ejemplo 10](https://github.com/jmjimenez2020/Mecatronica-2024-2025/blob/5108450948943cc77b3a884d119911bec872a1f6/L3%20-%20Dise%C3%B1o%202D.%20Inkscape/Ejemplos/Ejemplo10.svg)
 ***
 # Ejemplos w3school
 Ademas de los ejemplos que hemos visto en clase, hay una serie de ejemplos que se ven en en tutorial del siguente enlace [w3school](https://www.w3schools.com/graphics/svg_intro.asp). En la carpeta del github podemos encontrar mas ejemplos de este tutorial, que van mas alla que los vistos en clase, algunos de ellos podrian ser:
+***
+# Tutorial Inkscape
