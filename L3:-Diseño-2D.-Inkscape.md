@@ -1,6 +1,4 @@
-# L3: Diseño 2D. Inkscape
-
-En esta sesión de laboratorio vimos el formato SVG, 
+En esta sesión de laboratorio veremos el formato SVG, 
 que es utilizado para definir gráficos 2D vectoriales.
 
 Se nos ofrece como ejemplo el siguiente, que esta formado por un circulo,
