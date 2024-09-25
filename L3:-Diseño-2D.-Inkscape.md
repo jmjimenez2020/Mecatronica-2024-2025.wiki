@@ -1,6 +1,6 @@
 En esta sesión de laboratorio veremos el formato SVG, 
 que es utilizado para definir gráficos 2D vectoriales.
-# Ejemplos
+# Ejemplos Clase
 Primero, vamos a ver algunos ejemplos sencillos para entender el formato de estos ficheros 
 y para que sirven las etiquetas usadas en cada uno de ellos. Después haremos mas ejemplos distintos.
 ## Ejemplo 1
@@ -21,8 +21,29 @@ Para dibujar elipses lo podemos hacer de la misma forma que con los circulos, au
 
 ![Ejemplo 4](https://github.com/jmjimenez2020/Mecatronica-2024-2025/blob/5108450948943cc77b3a884d119911bec872a1f6/L3%20-%20Dise%C3%B1o%202D.%20Inkscape/Ejemplos/Ejemplo4.svg)
 ## Ejemplo 5
+Queremos definir un linea, esto lo hacemos con la etiqueta line, que tiene los parametros x1,y1 y x2,y2 que representan tanto el punto inicial como el final. Podemos cambiar el color del trazo con el atributo stroke.
+
+![Ejemplo 5](https://github.com/jmjimenez2020/Mecatronica-2024-2025/blob/5108450948943cc77b3a884d119911bec872a1f6/L3%20-%20Dise%C3%B1o%202D.%20Inkscape/Ejemplos/Ejemplo5.svg)
 ## Ejemplo 6
+También se pueden crear poligonos en SVG, mediante la etiqueta polygon. Con el parametro points indicamos los vertices del poligono, como pares de puntos de la forma (x,y) separados por un espacio x1,y1 x2,y2 x3,y3...
+
+![Ejemplo 6](https://github.com/jmjimenez2020/Mecatronica-2024-2025/blob/5108450948943cc77b3a884d119911bec872a1f6/L3%20-%20Dise%C3%B1o%202D.%20Inkscape/Ejemplos/Ejemplo6.svg)
 ## Ejemplo 7
+
+
+![Ejemplo 7](https://github.com/jmjimenez2020/Mecatronica-2024-2025/blob/5108450948943cc77b3a884d119911bec872a1f6/L3%20-%20Dise%C3%B1o%202D.%20Inkscape/Ejemplos/Ejemplo7.svg)
 ## Ejemplo 8
+
+
+![Ejemplo 8](https://github.com/jmjimenez2020/Mecatronica-2024-2025/blob/5108450948943cc77b3a884d119911bec872a1f6/L3%20-%20Dise%C3%B1o%202D.%20Inkscape/Ejemplos/Ejemplo8.svg)
 ## Ejemplo 9
+
+
+![Ejemplo 9](https://github.com/jmjimenez2020/Mecatronica-2024-2025/blob/5108450948943cc77b3a884d119911bec872a1f6/L3%20-%20Dise%C3%B1o%202D.%20Inkscape/Ejemplos/Ejemplo9.svg)
 ## Ejemplo 10
+
+
+![Ejemplo 10](https://github.com/jmjimenez2020/Mecatronica-2024-2025/blob/5108450948943cc77b3a884d119911bec872a1f6/L3%20-%20Dise%C3%B1o%202D.%20Inkscape/Ejemplos/Ejemplo10.svg)
+***
+# Ejemplos w3school
+Ademas de los ejemplos que hemos visto en clase, hay una serie de ejemplos que se ven en en tutorial del siguente enlace [w3school](https://www.w3schools.com/graphics/svg_intro.asp). En la carpeta del github podemos encontrar mas ejemplos de este tutorial, que van mas alla que los vistos en clase, algunos de ellos podrian ser:
